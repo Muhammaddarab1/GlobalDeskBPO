@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- Globe with network connections -->
+  <circle cx="150" cy="150" r="120" fill="#1a1a2e" stroke="#16213e" stroke-width="5"/>
+  
+  <!-- Continents -->
+  <path d="M100,100 Q130,80 160,100 T220,130 Q200,180 150,200 Q100,180 80,130 Q90,110 100,100 Z" fill="#00b4d8" opacity="0.8"/>
+  <path d="M180,90 Q220,100 240,140 Q230,180 200,200 Q170,190 160,170 Q190,150 180,120 Q170,100 180,90 Z" fill="#80ed99" opacity="0.8"/>
+  
+  <!-- Connection points -->
+  <circle cx="120" cy="110" r="5" fill="#ffffff"/>
+  <circle cx="180" cy="100" r="5" fill="#ffffff"/>
+  <circle cx="220" cy="150" r="5" fill="#ffffff"/>
+  <circle cx="150" cy="190" r="5" fill="#ffffff"/>
+  <circle cx="90" cy="140" r="5" fill="#ffffff"/>
+  
+  <!-- Connection lines -->
+  <line x1="120" y1="110" x2="180" y2="100" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="180" y1="100" x2="220" y2="150" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="220" y1="150" x2="150" y2="190" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="150" y1="190" x2="90" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="90" y1="140" x2="120" y2="110" stroke="#ffffff" stroke-width="1.5"/>
+</svg>
